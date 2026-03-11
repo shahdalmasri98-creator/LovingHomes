@@ -1,0 +1,1651 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>لوفينغ هومز | فندق الكلاب – هونج كونج</title>
+<meta name="description" content="لوفينغ هومز – فندق كلاب فاخر في هونج كونج. رعاية استثنائية، خدمات بيطرية، وحزم مخصصة."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet"/>
+
+
+
+
+<style>
+
+:root {
+  --cream: #FAF5EC;
+  --sand: #E8D5B0;
+  --gold: #C8882A;
+  --gold-light: #E8AB50;
+  --brown: #6B3A1F;
+  --brown-dark: #3D1E0A;
+  --green: #3D6142;
+  --green-light: #6A9B70;
+  --white: #FFFDF8;
+  --text: #2A1810;
+  --muted: #8A6A50;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Tajawal', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  direction: rtl;
+  overflow-x: hidden;
+  cursor: none;
+}
+
+/* SKIP LINK */
+.skip {
+  position: absolute; top: -60px; right: 0;
+  background: var(--brown); color: #fff;
+  padding: 10px 20px; border-radius: 0 0 8px 8px;
+  z-index: 9999; transition: top .2s; font-size: .9rem; text-decoration: none;
+}
+.skip:focus { top: 0; }
+
+/* NAV */
+nav {
+  position: fixed; top: 0; right: 0; left: 0; z-index: 500;
+  padding: 0 5%; display: flex; align-items: center;
+  justify-content: space-between; height: 68px;
+  transition: background .4s, box-shadow .4s;
+}
+nav.sc {
+  background: rgba(250,245,236,.95);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 2px 30px rgba(42,24,16,.08);
+}
+.n-logo {
+  font-family: 'Cormorant Garamond', serif; font-size: 1.55rem;
+  color: #fff; letter-spacing: .04em; text-decoration: none; transition: color .3s;
+}
+nav.sc .n-logo { color: var(--brown); }
+.n-logo b { color: var(--gold-light); font-style: italic; font-weight: 600; }
+.n-links { display: flex; gap: 2rem; list-style: none; }
+.n-links a {
+  text-decoration: none; color: rgba(255,255,255,.85);
+  font-weight: 500; font-size: .9rem; transition: color .2s;
+  position: relative; padding-bottom: 3px;
+}
+.n-links a::after {
+  content: ''; position: absolute; bottom: 0; right: 0;
+  width: 0; height: 1.5px; background: var(--gold-light); transition: width .3s;
+}
+.n-links a:hover, .n-links a:focus { color: var(--gold-light); }
+.n-links a:hover::after { width: 100%; }
+nav.sc .n-links a { color: var(--text); }
+nav.sc .n-links a:hover { color: var(--gold); }
+.n-cta {
+  background: var(--gold) !important; color: #fff !important;
+  padding: 9px 22px !important; border-radius: 50px; font-weight: 700 !important;
+}
+.n-cta:hover { background: var(--brown) !important; }
+.n-cta::after { display: none !important; }
+.ham {
+  display: none; flex-direction: column; gap: 5px;
+  background: none; border: none; cursor: none; padding: 4px;
+}
+.ham span { width: 25px; height: 2px; background: #fff; border-radius: 2px; transition: all .3s; display: block; }
+nav.sc .ham span { background: var(--brown); }
+.ham[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.ham[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.ham[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.mob {
+  display: none; position: fixed; top: 68px; right: 0; left: 0;
+  background: var(--white); border-bottom: 1px solid var(--sand);
+  padding: 1.5rem 5%; z-index: 498; flex-direction: column; gap: .8rem;
+}
+.mob.open { display: flex; }
+.mob a {
+  text-decoration: none; color: var(--text); font-weight: 600;
+  font-size: 1rem; padding: .4rem 0; border-bottom: 1px solid var(--sand);
+}
+
+/* HERO */
+#hero {
+  position: relative; height: 100vh; min-height: 650px;
+  overflow: hidden; display: flex; align-items: center;
+}
+#hv {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; z-index: 0;
+}
+.h-ov1 {
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(30,15,5,.78) 0%, rgba(20,10,3,.25) 70%, transparent 100%);
+  z-index: 1;
+}
+.h-ov2 {
+  position: absolute; bottom: 0; left: 0; right: 0; height: 180px;
+  background: linear-gradient(to top, var(--cream), transparent); z-index: 2;
+}
+#pcvs { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.sh { position: absolute; border-radius: 50%; pointer-events: none; z-index: 2; }
+.sh1 { width: 550px; height: 550px; border: 1px solid rgba(200,136,42,.18); top: -120px; left: -180px; }
+.sh2 { width: 320px; height: 320px; border: 1px solid rgba(200,136,42,.12); bottom: 8%; right: 4%; }
+.sh3 { width: 200px; height: 200px; background: radial-gradient(circle, rgba(200,136,42,.07), transparent); top: 28%; right: 12%; }
+.hc { position: relative; z-index: 5; max-width: 700px; padding: 0 5%; }
+.h-pre { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 1.5rem; }
+.h-pre-l { width: 38px; height: 1px; background: var(--gold-light); }
+.h-pre-t { font-size: .78rem; font-weight: 800; letter-spacing: .18em; color: var(--gold-light); text-transform: uppercase; }
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3rem, 6vw, 5.5rem); line-height: 1.05;
+  color: #fff; margin-bottom: 1.3rem;
+}
+h1 i { color: var(--gold-light); font-style: italic; display: block; }
+.h-desc {
+  font-size: 1.02rem; color: rgba(255,255,255,.76); line-height: 1.9;
+  max-width: 470px; margin-bottom: 2.5rem; font-weight: 300;
+}
+.h-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+.bg {
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  color: #fff; padding: 14px 34px; border-radius: 50px;
+  text-decoration: none; font-weight: 700; font-size: .97rem;
+  border: none; cursor: none; transition: transform .25s, box-shadow .25s;
+  box-shadow: 0 8px 28px rgba(200,136,42,.45); display: inline-block;
+}
+.bg:hover { transform: translateY(-3px); box-shadow: 0 14px 40px rgba(200,136,42,.55); }
+.bw {
+  background: transparent; color: #fff; padding: 14px 34px;
+  border-radius: 50px; text-decoration: none; font-weight: 600;
+  font-size: .97rem; border: 1.5px solid rgba(255,255,255,.5);
+  transition: all .25s; display: inline-block;
+}
+.bw:hover { background: rgba(255,255,255,.12); border-color: #fff; transform: translateY(-3px); }
+.h-scr {
+  position: absolute; bottom: 38px; left: 50%;
+  transform: translateX(-50%); z-index: 5;
+  display: flex; flex-direction: column; align-items: center; gap: 7px;
+}
+.h-scr span { font-size: .7rem; color: rgba(255,255,255,.7); letter-spacing: .14em; text-transform: uppercase; }
+.h-scr-l { width: 1px; height: 48px; background: linear-gradient(to bottom, rgba(255,255,255,.75), transparent); }
+
+/* MARQUEE */
+.mq { background: var(--gold); padding: 13px 0; overflow: hidden; }
+.mq-t { display: flex; gap: 2.5rem; white-space: nowrap; }
+.mq-t span { font-size: .8rem; font-weight: 800; letter-spacing: .15em; color: #fff; text-transform: uppercase; }
+.mq-s { color: rgba(255,255,255,.4); }
+
+/* STATS */
+#stats { background: var(--brown); padding: 50px 5%; }
+.st-in { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 2rem; max-width: 1100px; margin: 0 auto; }
+.st-b { text-align: center; color: #fff; }
+.st-n { font-family: 'Cormorant Garamond', serif; font-size: 3.2rem; font-weight: 700; color: var(--gold-light); line-height: 1; display: block; }
+.st-l { font-size: .82rem; color: rgba(255,255,255,.6); margin-top: 4px; letter-spacing: .04em; }
+.st-dv { width: 1px; background: rgba(255,255,255,.12); align-self: stretch; }
+
+/* SECTION BASE */
+section { padding: 90px 5%; }
+.s-tag { text-align: center; font-size: .73rem; font-weight: 800; letter-spacing: .2em; color: var(--gold); text-transform: uppercase; margin-bottom: .6rem; }
+.s-h { text-align: center; font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 4vw, 3.2rem); color: var(--brown-dark); margin-bottom: .9rem; line-height: 1.2; }
+.s-h em { color: var(--gold); font-style: italic; }
+.s-p { text-align: center; color: var(--muted); max-width: 570px; margin: 0 auto 3.5rem; line-height: 1.9; font-size: .97rem; }
+
+/* FACILITIES */
+#facilities { background: var(--white); position: relative; overflow: hidden; }
+#facilities::before {
+  content: ''; position: absolute; top: -200px; right: -200px;
+  width: 600px; height: 600px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(200,136,42,.05), transparent 70%); pointer-events: none;
+}
+.fg { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.8rem; max-width: 1150px; margin: 0 auto; }
+.fc {
+  background: #fff; border-radius: 22px; overflow: hidden;
+  border: 1px solid var(--sand); transition: transform .3s, box-shadow .3s;
+  cursor: none; position: relative;
+}
+.fc::after {
+  content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  transform: scaleX(0); transform-origin: right; transition: transform .4s;
+}
+.fc:hover { transform: translateY(-6px); box-shadow: 0 18px 48px rgba(107,58,31,.12); }
+.fc:hover::after { transform: scaleX(1); transform-origin: left; }
+.fc-img { width: 100%; height: 155px; object-fit: cover; display: block; transition: transform .45s; }
+.fc:hover .fc-img { transform: scale(1.06); }
+.fc-ph { width: 100%; height: 155px; background: linear-gradient(135deg, var(--sand), rgba(232,213,176,.5)); display: flex; align-items: center; justify-content: center; font-size: 2.8rem; }
+.fc-bd { padding: 1.4rem 1.5rem 1.6rem; }
+.fc-t { font-weight: 700; font-size: 1rem; color: var(--brown-dark); margin-bottom: .35rem; }
+.fc-d { font-size: .86rem; color: var(--muted); line-height: 1.7; }
+
+/* PACKAGES */
+#packages { background: linear-gradient(170deg, var(--cream), rgba(232,213,176,.25)); }
+.pg { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; max-width: 1150px; margin: 0 auto 2.5rem; }
+.pc {
+  border-radius: 26px; overflow: hidden; background: #fff;
+  border: 1.5px solid var(--sand); transition: transform .3s, box-shadow .3s;
+  position: relative; cursor: none;
+}
+.pc:hover { transform: translateY(-8px); box-shadow: 0 22px 55px rgba(107,58,31,.14); }
+.pc.star { border-color: var(--gold); }
+.pc-rib {
+  position: absolute; top: 18px; left: 18px;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  color: #fff; font-size: .68rem; font-weight: 800; letter-spacing: .1em;
+  padding: 4px 13px; border-radius: 50px; text-transform: uppercase; z-index: 2;
+}
+.pc-hd { padding: 1.8rem 1.8rem 1.4rem; position: relative; overflow: hidden; min-height: 110px; }
+.pc-hd-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .15; transition: opacity .4s; }
+.pc:hover .pc-hd-img { opacity: .25; }
+.pc-hd-ov { position: absolute; inset: 0; background: linear-gradient(135deg, var(--brown) 0%, var(--brown-dark) 100%); }
+.pc.star .pc-hd-ov { background: linear-gradient(135deg, #8B4A1A, var(--brown-dark)); }
+.pc-hd-c { position: relative; z-index: 1; }
+.pc-n { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: #fff; font-weight: 700; margin-bottom: .3rem; }
+.pc-s { font-size: .86rem; color: rgba(255,255,255,.58); }
+.pc-bd { padding: 1.8rem 1.8rem 2rem; }
+.pc-f { display: flex; align-items: flex-start; gap: .75rem; margin-bottom: .95rem; font-size: .9rem; color: var(--text); line-height: 1.5; }
+.pc-ck { width: 20px; height: 20px; border-radius: 50%; background: linear-gradient(135deg, var(--green), var(--green-light)); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+.pc-ck svg { width: 10px; height: 10px; fill: none; stroke: #fff; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.pc-btn { display: block; text-align: center; background: var(--brown); color: #fff; padding: 13px; border-radius: 50px; text-decoration: none; font-weight: 700; margin-top: 1.5rem; transition: background .2s, transform .2s; font-size: .93rem; }
+.pc-btn:hover { background: var(--gold); transform: translateY(-2px); }
+.pc.star .pc-btn { background: linear-gradient(135deg, var(--gold), var(--gold-light)); }
+.pc.star .pc-btn:hover { background: var(--brown); }
+.cb { max-width: 740px; margin: 0 auto; background: var(--brown); border-radius: 26px; padding: 2.8rem; text-align: center; position: relative; overflow: hidden; }
+.cb::before { content: ''; position: absolute; top: -100px; right: -100px; width: 300px; height: 300px; border-radius: 50%; background: rgba(200,136,42,.14); }
+.cb::after { content: ''; position: absolute; bottom: -80px; left: -80px; width: 240px; height: 240px; border-radius: 50%; background: rgba(200,136,42,.1); }
+.cb-c { position: relative; z-index: 1; }
+.cb-c h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; color: #fff; margin-bottom: .6rem; }
+.cb-c p { color: rgba(255,255,255,.62); font-size: .93rem; line-height: 1.8; margin-bottom: 1.4rem; }
+
+/* GALLERY */
+#gallery { background: var(--brown-dark); padding: 90px 5%; }
+#gallery .s-h { color: #fff; }
+.gallery-desc { color: rgba(255,255,255,.52); }
+.gg { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; max-width: 1150px; margin: 0 auto; }
+.gi { border-radius: 14px; overflow: hidden; position: relative; cursor: none; }
+.gi img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s; }
+.gi:hover img { transform: scale(1.07); }
+.gi-ov { position: absolute; inset: 0; background: rgba(30,15,5,.45); opacity: 0; transition: opacity .3s; display: flex; align-items: center; justify-content: center; }
+.gi:hover .gi-ov { opacity: 1; }
+.gi-z { width: 44px; height: 44px; border: 2px solid #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.gi-z svg { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 2; }
+.gi-ph { width: 100%; background: linear-gradient(135deg, rgba(200,136,42,.15), rgba(107,58,31,.25)); display: flex; align-items: center; justify-content: center; font-size: 1rem; color: rgba(255,255,255,.4); }
+
+/* LIGHTBOX */
+#lb { position: fixed; inset: 0; background: rgba(0,0,0,.93); z-index: 2000; display: none; align-items: center; justify-content: center; }
+#lb.on { display: flex; }
+#lb img { max-width: 90vw; max-height: 85vh; border-radius: 12px; object-fit: contain; }
+#lb-x { position: absolute; top: 20px; left: 20px; background: rgba(255,255,255,.1); border: none; color: #fff; width: 44px; height: 44px; border-radius: 50%; font-size: 1.4rem; cursor: none; display: flex; align-items: center; justify-content: center; transition: background .2s; }
+#lb-x:hover { background: var(--gold); }
+
+/* ABOUT */
+#about { background: var(--white); }
+.ab-g { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; max-width: 1150px; margin: 0 auto; }
+.ab-iw { position: relative; }
+.ab-img { width: 100%; height: 470px; object-fit: cover; border-radius: 22px; display: block; }
+.ab-ph { width: 100%; height: 470px; border-radius: 22px; background: linear-gradient(135deg, var(--sand), var(--cream)); display: flex; align-items: center; justify-content: center; font-size: 5rem; }
+.ab-bd { position: absolute; bottom: -24px; right: -24px; background: var(--brown); border-radius: 18px; padding: 1.3rem 1.7rem; color: #fff; text-align: center; box-shadow: 0 10px 38px rgba(107,58,31,.3); }
+.ab-bd-n { font-family: 'Cormorant Garamond', serif; font-size: 2.4rem; font-weight: 700; color: var(--gold-light); line-height: 1; }
+.ab-bd-t { font-size: .78rem; color: rgba(255,255,255,.65); margin-top: 3px; }
+.ab-tx h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem); color: var(--brown-dark); margin-bottom: 1.2rem; line-height: 1.25; text-align: right; }
+.ab-tx h2 em { color: var(--gold); font-style: italic; }
+.ab-tx p { color: var(--muted); line-height: 1.9; margin-bottom: 1.1rem; font-size: .96rem; }
+.ab-vs { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; margin-top: 1.8rem; }
+.av { display: flex; align-items: flex-start; gap: .75rem; }
+.av-ic { width: 40px; height: 40px; border-radius: 12px; background: linear-gradient(135deg, var(--sand), rgba(200,136,42,.2)); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1.1rem; }
+.av-tx h4 { font-weight: 700; font-size: .9rem; color: var(--brown-dark); margin-bottom: .18rem; }
+.av-tx p { font-size: .8rem; color: var(--muted); line-height: 1.5; }
+
+/* WAVE */
+.wv { width: 100%; overflow: hidden; line-height: 0; background: var(--brown-dark); }
+.wv svg { display: block; width: 100%; }
+
+/* CONTACT */
+#contact { background: linear-gradient(170deg, var(--cream), var(--white)); }
+.co-g { display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; max-width: 1100px; margin: 0 auto; align-items: start; }
+.co-i h3 { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--brown-dark); margin-bottom: 1rem; }
+.co-i p { color: var(--muted); line-height: 1.85; margin-bottom: 1.5rem; font-size: .95rem; }
+.cd { display: flex; align-items: center; gap: .9rem; margin-bottom: 1.2rem; }
+.cd-ic { width: 46px; height: 46px; background: var(--brown); border-radius: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.cd-ic svg { width: 20px; height: 20px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.cd-tx span { display: block; font-size: .76rem; color: var(--muted); margin-bottom: 2px; }
+.cd-tx strong { font-size: .94rem; color: var(--text); }
+.cf { background: #fff; border-radius: 26px; padding: 2.6rem; border: 1px solid var(--sand); box-shadow: 0 10px 48px rgba(107,58,31,.07); }
+.fg2 { display: flex; flex-direction: column; gap: 6px; margin-bottom: 1.1rem; }
+.fr2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+label { font-size: .83rem; font-weight: 700; color: var(--brown); }
+input, select, textarea { font-family: 'Tajawal', sans-serif; font-size: .93rem; padding: 11px 15px; border: 1.5px solid var(--sand); border-radius: 13px; background: var(--cream); color: var(--text); direction: rtl; transition: border-color .2s, box-shadow .2s, transform .2s; outline: none; width: 100%; }
+input:focus, select:focus, textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(200,136,42,.1); transform: translateY(-1px); }
+textarea { min-height: 115px; resize: vertical; }
+.fb { width: 100%; background: linear-gradient(135deg, var(--brown), var(--brown-dark)); color: #fff; padding: 14px; border-radius: 50px; border: none; font-family: 'Tajawal', sans-serif; font-size: .98rem; font-weight: 700; cursor: none; transition: transform .2s, box-shadow .2s; }
+.fb:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(107,58,31,.3); }
+.sbox { display: none; text-align: center; padding: 1rem; background: rgba(61,97,66,.08); border: 1px solid var(--green-light); border-radius: 13px; color: var(--green); font-weight: 600; margin-top: 1rem; }
+
+/* FOOTER */
+footer { background: var(--brown-dark); color: rgba(255,255,255,.48); padding: 50px 5% 28px; position: relative; overflow: hidden; }
+footer::before { content: ''; position: absolute; top: -160px; left: -160px; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(circle, rgba(200,136,42,.06), transparent 70%); }
+.ft { display: flex; justify-content: space-between; gap: 3rem; margin-bottom: 2rem; flex-wrap: wrap; position: relative; z-index: 1; align-items: flex-start; }
+.fb2 .fl { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; color: var(--gold-light); display: inline-block; margin-bottom: .6rem; text-decoration: none; }
+.fb2 p { font-size: .86rem; line-height: 1.8; max-width: 250px; }
+.fc2 h4 { color: rgba(255,255,255,.78); font-size: .87rem; margin-bottom: .9rem; letter-spacing: .04em; }
+.fc2 a { display: block; color: rgba(255,255,255,.42); text-decoration: none; font-size: .86rem; margin-bottom: .45rem; transition: color .2s; }
+.fc2 a:hover { color: var(--gold-light); }
+.fb3 { border-top: 1px solid rgba(255,255,255,.07); padding-top: 1.4rem; text-align: center; font-size: .8rem; position: relative; z-index: 1; }
+
+/* BACK TO TOP */
+#bt { position: fixed; bottom: 28px; left: 28px; width: 44px; height: 44px; background: var(--gold); border: none; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: none; opacity: 0; transform: translateY(18px); transition: opacity .3s, transform .3s; z-index: 200; box-shadow: 0 5px 18px rgba(200,136,42,.4); }
+#bt.on { opacity: 1; transform: translateY(0); }
+#bt svg { width: 17px; height: 17px; fill: none; stroke: #fff; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* CURSOR */
+#cur { position: fixed; width: 10px; height: 10px; background: var(--gold); border-radius: 50%; pointer-events: none; z-index: 9999; transform: translate(-50%,-50%); transition: width .3s, height .3s, background .3s; mix-blend-mode: multiply; }
+#cur-r { position: fixed; width: 34px; height: 34px; border: 1.5px solid var(--gold); border-radius: 50%; pointer-events: none; z-index: 9998; transform: translate(-50%,-50%); transition: width .3s, height .3s, opacity .3s; }
+body.hov #cur { width: 18px; height: 18px; background: var(--brown); }
+body.hov #cur-r { width: 48px; height: 48px; opacity: .5; }
+
+/* === animations.css === */
+/* ═══════════════════════════════════════
+   animations.css – Loving Homes Animations
+   ═══════════════════════════════════════ */
+
+/* LOADER */
+#ldr {
+  position: fixed; inset: 0; background: var(--brown-dark); z-index: 10000;
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 24px; transition: opacity .7s;
+}
+#ldr.hide { opacity: 0; pointer-events: none; }
+.ldr-logo {
+  font-family: 'Cormorant Garamond', serif; font-size: 2.8rem;
+  color: var(--gold-light); letter-spacing: .1em;
+  animation: fadeUp .8s .2s both;
+}
+.ldr-bar { width: 200px; height: 2px; background: rgba(255,255,255,.1); border-radius: 2px; overflow: hidden; }
+.ldr-fill { height: 100%; background: linear-gradient(90deg, var(--gold), var(--gold-light)); animation: fillBar 2s ease forwards; }
+
+/* HERO ENTRANCE */
+.h-pre { animation: fadeUp .8s .4s both; opacity: 0; }
+h1 { animation: fadeUp .9s .6s both; opacity: 0; }
+.h-desc { animation: fadeUp .9s .8s both; opacity: 0; }
+.h-btns { animation: fadeUp .9s 1s both; opacity: 0; }
+
+/* SHAPES */
+.sh1 { animation: rot 28s linear infinite; }
+.sh2 { animation: rot 20s linear infinite reverse; }
+.sh3 { animation: flt 7s ease-in-out infinite; }
+
+/* SCROLL LINE */
+.h-scr-l { animation: scr 2.2s ease-in-out infinite; }
+
+/* MARQUEE */
+.mq-t { animation: mqa 22s linear infinite; }
+
+/* SCROLL REVEAL */
+.rv { opacity: 0; transform: translateY(38px); transition: opacity .7s ease, transform .7s ease; }
+.rv.on { opacity: 1; transform: translateY(0); }
+.rvl { opacity: 0; transform: translateX(-38px); transition: opacity .7s ease, transform .7s ease; }
+.rvl.on { opacity: 1; transform: translateX(0); }
+.rvr { opacity: 0; transform: translateX(38px); transition: opacity .7s ease, transform .7s ease; }
+.rvr.on { opacity: 1; transform: translateX(0); }
+
+/* KEYFRAMES */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fillBar { to { width: 100%; } }
+@keyframes rot { to { transform: rotate(360deg); } }
+@keyframes flt {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-22px); }
+}
+@keyframes scr {
+  0%, 100% { transform: scaleY(1); }
+  50%       { transform: scaleY(.4); transform-origin: bottom; }
+}
+@keyframes mqa {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* === responsive.css === */
+/* ═══════════════════════════════════════
+   responsive.css – Loving Homes Responsive
+   ═══════════════════════════════════════ */
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .ab-g { grid-template-columns: 1fr; }
+  .ab-iw { display: none; }
+  .co-g { grid-template-columns: 1fr; }
+  .gg { grid-template-columns: repeat(2, 1fr); }
+  .gi:nth-child(1) { grid-column: span 2; }
+  .pg { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .n-links { display: none; }
+  .ham { display: flex; }
+  .fr2 { grid-template-columns: 1fr; }
+  .st-in { flex-direction: column; align-items: center; }
+  .st-dv { display: none; }
+  section { padding: 70px 5%; }
+  .gg { grid-template-columns: repeat(2, 1fr); }
+  h1 { font-size: 2.6rem; }
+  .h-desc { font-size: .95rem; }
+  .h-btns { flex-direction: column; gap: .8rem; }
+  .bg, .bw { text-align: center; }
+  .ft { flex-direction: column; gap: 2rem; }
+  .co-g { gap: 2rem; }
+  .cf { padding: 1.8rem 1.4rem; }
+  .pg { grid-template-columns: 1fr; }
+  .fg { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+  .gg { grid-template-columns: 1fr; }
+  .gi:nth-child(1) { grid-column: span 1; }
+  .ab-vs { grid-template-columns: 1fr; }
+  .st-n { font-size: 2.5rem; }
+  nav { padding: 0 4%; }
+  section { padding: 55px 4%; }
+  .cb { padding: 2rem 1.5rem; }
+}
+
+/* LARGE SCREENS */
+@media (min-width: 1400px) {
+  .fg { grid-template-columns: repeat(4, 1fr); }
+  .gg { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* === darkmode.css === */
+/* ═══════════════════════════════════════
+   darkmode.css – Dark Mode Overrides
+   Only activates when html.dark is set
+   ═══════════════════════════════════════ */
+
+html.dark {
+  --cream:       #1C1008;
+  --sand:        #3A2010;
+  --gold:        #C8882A;
+  --gold-light:  #E8AB50;
+  --brown:       #C8A070;
+  --brown-dark:  #EAD0A0;
+  --green:       #5A8A60;
+  --green-light: #7AAA80;
+  --white:       #241408;
+  --text:        #F0E0C8;
+  --muted:       #B09070;
+}
+
+html.dark body {
+  background: #1C1008;
+  color: #F0E0C8;
+}
+
+/* NAV */
+html.dark nav.sc {
+  background: rgba(28,16,8,.96);
+  box-shadow: 0 2px 30px rgba(0,0,0,.5);
+}
+html.dark .n-logo { color: #EAD0A0; }
+html.dark nav.sc .n-logo { color: #EAD0A0; }
+html.dark nav.sc .n-links a { color: #C8A070; }
+html.dark nav.sc .n-links a:hover { color: var(--gold-light); }
+html.dark .mob { background: #1C1008; border-top: 1px solid #3A2010; }
+html.dark .mob a { color: #C8A070; border-bottom-color: #3A2010; }
+
+/* HERO - keep as is (dark already) */
+
+/* MARQUEE */
+html.dark .mq { background: #120B04; }
+
+/* STATS */
+html.dark #stats { background: #120B04; }
+html.dark .st-dv { background: #3A2010; }
+html.dark .st-l  { color: #B09070; }
+
+/* SECTION HEADERS */
+html.dark .s-tag { color: var(--gold); }
+html.dark .s-h   { color: #EAD0A0; }
+html.dark .s-p   { color: #B09070; }
+
+/* FACILITIES */
+html.dark #facilities { background: #1C1008; }
+html.dark .fc {
+  background: #241408;
+  border: 1px solid #3A2010;
+}
+html.dark .fc:hover {
+  background: #2E1A0A;
+  border-color: var(--gold);
+}
+html.dark .fc-ph { background: #3A2010; color: var(--gold-light); }
+html.dark .fc-t  { color: #EAD0A0; }
+html.dark .fc-d  { color: #B09070; }
+
+/* PACKAGES */
+html.dark #packages { background: #180E06; }
+html.dark .pc {
+  background: #241408;
+  border-color: #3A2010;
+}
+html.dark .pc.star { border-color: var(--gold); }
+html.dark .pc-hd   { background: #2E1A0A; }
+html.dark .pc-n    { color: #EAD0A0; }
+html.dark .pc-s    { color: #B09070; }
+html.dark .pc-f    { color: #D0B890; border-color: #3A2010; }
+html.dark .pc-ck   { border-color: var(--gold); background: rgba(200,136,42,.15); }
+html.dark .cb      { background: #120B04; border-color: #3A2010; }
+html.dark .cb h3   { color: #EAD0A0; }
+html.dark .cb p    { color: #B09070; }
+
+/* GALLERY */
+html.dark #gallery { background: #1C1008; }
+html.dark .gi-ph   { background: #241408; }
+html.dark #lb      { background: rgba(0,0,0,.93); }
+
+/* ABOUT */
+html.dark #about    { background: #180E06; }
+html.dark .ab-ph    { background: #241408; }
+html.dark .ab-bd    { background: rgba(200,136,42,.12); border-color: rgba(200,136,42,.2); }
+html.dark .ab-tx h2 { color: #EAD0A0; }
+html.dark .ab-tx p  { color: #B09070; }
+html.dark .av-ic    { background: #3A2010; }
+html.dark .av-tx h4 { color: #EAD0A0; }
+html.dark .av-tx p  { color: #B09070; }
+html.dark .wv svg path { fill: #180E06; }
+
+/* CONTACT */
+html.dark #contact  { background: #1C1008; }
+html.dark .co-i h3  { color: #EAD0A0; }
+html.dark .co-i > p { color: #B09070; }
+html.dark .cd-ic    { background: #3A2010; }
+html.dark .cd-tx span   { color: #B09070; }
+html.dark .cd-tx strong { color: #EAD0A0; }
+html.dark .cf       { background: #241408; border-color: #3A2010; }
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background: #1C1008 !important;
+  border-color: #3A2010 !important;
+  color: #E8C890 !important;
+}
+html.dark input::placeholder,
+html.dark textarea::placeholder { color: #6A4A28 !important; }
+html.dark label { color: #B09070 !important; }
+
+/* FOOTER */
+html.dark footer     { background: #120B04; border-top: 1px solid #3A2010; }
+html.dark footer h4  { color: #EAD0A0; }
+html.dark footer a   { color: #B09070; }
+html.dark footer a:hover { color: var(--gold-light); }
+html.dark .fb3       { color: #6A4A28; border-top: 1px solid #3A2010; }
+html.dark .fl        { color: #EAD0A0 !important; }
+
+/* BACK TO TOP */
+html.dark #bt { background: var(--gold); }
+
+/* LOADER */
+html.dark #ldr { background: #1C1008; }
+
+/* CURSOR */
+html.dark #cur   { border-color: var(--gold-light); }
+html.dark #cur-r { background: var(--gold-light); }
+</style>
+</head>
+<body>
+
+<div id="cur" aria-hidden="true"></div>
+<div id="cur-r" aria-hidden="true"></div>
+
+<div id="ldr" aria-hidden="true" role="status" aria-label="جاري التحميل">
+  <div class="ldr-logo">Loving Homes</div>
+  <div class="ldr-bar"><div class="ldr-fill"></div></div>
+</div>
+
+<a href="#main" class="skip">الانتقال إلى المحتوى الرئيسي</a>
+
+<nav id="nav" role="navigation" aria-label="القائمة الرئيسية">
+  <a href="#hero" class="n-logo">Loving <b>Homes</b></a>
+  <ul class="n-links">
+    <li><a href="#facilities">المرافق</a></li>
+    <li><a href="#packages">الحزم</a></li>
+    <li><a href="#gallery">الصور</a></li>
+    <li><a href="#video">الفيديو</a></li>
+    <li><a href="#about">عن الشركة</a></li>
+    <li><a href="#contact" class="n-cta">احجز الآن</a></li>
+  </ul>
+  <button class="ham" aria-expanded="false" aria-controls="mob-nav" aria-label="فتح القائمة">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div id="mob-nav" class="mob" role="menu">
+  <a href="#facilities">المرافق</a>
+  <a href="#packages">الحزم</a>
+  <a href="#gallery">الصور</a>
+  <a href="#video">الفيديو</a>
+  <a href="#about">عن الشركة</a>
+  <a href="#contact">تواصل معنا</a>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section id="hero" aria-labelledby="h1">
+  <video id="hv" autoplay muted loop playsinline aria-hidden="true" style="display:none"></video>
+  <img id="hero-local-img" src="../Videos/dogs-animated.svg" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;"/>
+  <div class="h-ov1" aria-hidden="true"></div>
+  <div class="h-ov2" aria-hidden="true"></div>
+  <canvas id="pcvs" aria-hidden="true"></canvas>
+  <div class="sh sh1" aria-hidden="true"></div>
+  <div class="sh sh2" aria-hidden="true"></div>
+  <div class="sh sh3" aria-hidden="true"></div>
+  <div class="hc">
+    <div class="h-pre"><span class="h-pre-l"></span><span class="h-pre-t">هونج كونج · رعاية فاخرة</span></div>
+    <h1 id="h1">مكان يشعر فيه<br/><i>كلبك بالمنزل</i></h1>
+    <p class="h-desc">فندق كلاب فاخر يوفر رعاية استثنائية على مدار الساعة، بيئة آمنة، وتجارب مصممة خصيصاً لإسعاد رفيقك الوبري.</p>
+    <div class="h-btns">
+      <a href="#packages" class="bg">استكشف الحزم</a>
+      <a href="#video" class="bw">مشاهدة الفيديو</a>
+      <a href="#contact" class="bw">احجز الآن</a>
+    </div>
+  </div>
+  <div class="h-scr" aria-hidden="true"><span>اكتشف المزيد</span><div class="h-scr-l"></div></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq" aria-hidden="true">
+  <div class="mq-t" id="mqt">
+    <span>رعاية فاخرة</span><span class="mq-s">✦</span>
+    <span>خدمات بيطرية ٢٤/٧</span><span class="mq-s">✦</span>
+    <span>بيئة آمنة</span><span class="mq-s">✦</span>
+    <span>تحديثات يومية</span><span class="mq-s">✦</span>
+    <span>هونج كونج</span><span class="mq-s">✦</span>
+    <span>حزم مخصصة</span><span class="mq-s">✦</span>
+    <span>رعاية فاخرة</span><span class="mq-s">✦</span>
+    <span>خدمات بيطرية ٢٤/٧</span><span class="mq-s">✦</span>
+    <span>بيئة آمنة</span><span class="mq-s">✦</span>
+    <span>تحديثات يومية</span><span class="mq-s">✦</span>
+    <span>هونج كونج</span><span class="mq-s">✦</span>
+    <span>حزم مخصصة</span><span class="mq-s">✦</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<div id="stats" role="region" aria-label="إحصاءات">
+  <div class="st-in">
+    <div class="st-b"><span class="st-n" data-c="24">0</span><div class="st-l">ساعة رعاية بيطرية يومياً</div></div>
+    <div class="st-dv"></div>
+    <div class="st-b"><span class="st-n" data-c="4">0</span><div class="st-l">أنشطة يومية في الحزمة المميزة</div></div>
+    <div class="st-dv"></div>
+    <div class="st-b"><span class="st-n" data-c="8">0</span><div class="st-l">مرافق متكاملة</div></div>
+    <div class="st-dv"></div>
+    <div class="st-b"><span class="st-n" data-c="3">0</span><div class="st-l">حزم إقامة متنوعة</div></div>
+  </div>
+</div>
+
+<!-- FACILITIES -->
+<section id="facilities" aria-labelledby="fh">
+  <p class="s-tag rv">خدماتنا</p>
+  <h2 class="s-h rv" id="fh">مرافق <em>عالمية المستوى</em></h2>
+  <p class="s-p rv">كل ما يحتاجه كلبك لإقامة مريحة وممتعة تحت إشراف فريق متخصص.</p>
+  <div class="fg" id="fac-g">
+    <div class="fc rv"><div class="fc-ph" id="fph0">✂</div><div class="fc-bd"><div class="fc-t">صالة الحلاقة والمنتجع</div><div class="fc-d">خدمات تجميل متكاملة وجلسات استرخاء فاخرة تجعل كلبك يبدو رائعاً دائماً.</div></div></div>
+    <div class="fc rv"><div class="fc-ph" id="fph1">🌡</div><div class="fc-bd"><div class="fc-t">غرف مكيفة بتدفئة أرضية</div><div class="fc-d">تدفئة وتبريد تحت الأرضية مع تلفزيون لأقصى درجات الراحة.</div></div></div>
+    <div class="fc rv"><div class="fc-ph" id="fph2">🚗</div><div class="fc-bd"><div class="fc-t">خدمة التوصيل</div><div class="fc-d">نوصل كلبك من وإلى أي مكان في هونج كونج بكل أمان وراحة.</div></div></div>
+    <div class="fc rv"><div class="fc-ph" id="fph3">🌿</div><div class="fc-bd"><div class="fc-t">مراعي خارجية آمنة</div><div class="fc-d">مساحات خضراء مسوّرة بالكامل للجري والاستكشاف بحرية تامة.</div></div></div>
+    <div class="fc rv"><div class="fc-ph" id="fph4">🏥</div><div class="fc-bd"><div class="fc-t">رعاية بيطرية على مدار الساعة</div><div class="fc-d">طاقم بيطري متاح 24/7 لضمان صحة وسلامة كلبك في جميع الأوقات.</div></div></div>
+    <div class="fc rv"><div class="fc-ph" id="fph5">🏠</div><div class="fc-bd"><div class="fc-t">حظيرة لعب داخلية</div><div class="fc-d">منطقة لعب مغطاة للتسلية في جميع الأحوال الجوية.</div></div></div>
+    <div class="fc rv"><div class="fc-ph" id="fph6">🌲</div><div class="fc-bd"><div class="fc-t">التمشية في الغابات</div><div class="fc-d">جولات طبيعية ممتعة في المسارات الخضراء للاستمتاع بالهواء الطلق.</div></div></div>
+    <div class="fc rv"><div class="fc-ph" id="fph7">📸</div><div class="fc-bd"><div class="fc-t">مراقبة الحيوانات الأليفة</div><div class="fc-d">تحديثات وصور يومية تبقيك على اطلاع دائم بأحوال كلبك.</div></div></div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages" aria-labelledby="pkh">
+  <p class="s-tag rv">اختر ما يناسبك</p>
+  <h2 class="s-h rv" id="pkh">حزمنا <em>المتميزة</em></h2>
+  <p class="s-p rv">ثلاث حزم مصممة لتلبية احتياجات كل كلب، مع إمكانية التخصيص الكامل.</p>
+  <div class="pg">
+    <article class="pc rv">
+      <div class="pc-hd">
+        <div class="pc-hd-ov"></div>
+        <div class="pc-hd-c"><div class="pc-n">حزمة اليوم</div><div class="pc-s">رفقة ممتعة ليوم واحد</div></div>
+      </div>
+      <div class="pc-bd">
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> المشي مرتين يومياً</div>
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> منطقة لعب خارجية</div>
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> مسار اللياقة البدنية</div>
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> حفر الرمل المرح</div>
+        <a href="#contact" class="pc-btn">احجز هذه الحزمة</a>
+      </div>
+    </article>
+    <article class="pc star rv">
+      <div class="pc-rib">الأكثر شيوعاً</div>
+      <div class="pc-hd">
+        <div class="pc-hd-ov"></div>
+        <div class="pc-hd-c"><div class="pc-n">الكلاسيكية</div><div class="pc-s">توازن مثالي بين الراحة والمتعة</div></div>
+      </div>
+      <div class="pc-bd">
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> المشي 3 مرات / 3 أنشطة يومياً</div>
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> حظيرة لعب داخلية</div>
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> منطقة استرخاء خاصة</div>
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> جلسة حلاقة وتنظيف</div>
+        <a href="#contact" class="pc-btn">احجز هذه الحزمة</a>
+      </div>
+    </article>
+    <article class="pc rv">
+      <div class="pc-hd">
+        <div class="pc-hd-ov"></div>
+        <div class="pc-hd-c"><div class="pc-n">المميزة</div><div class="pc-s">تجربة فاخرة لا مثيل لها</div></div>
+      </div>
+      <div class="pc-bd">
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> المشي 4 مرات / 4 أنشطة يومياً</div>
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> مساحة عشب خاصة</div>
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> تحديثات وصور يومية</div>
+        <div class="pc-f"><div class="pc-ck"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></div> مكافآت متفق عليها مع المالك</div>
+        <a href="#contact" class="pc-btn">احجز هذه الحزمة</a>
+      </div>
+    </article>
+  </div>
+  <div class="cb rv">
+    <div class="cb-c">
+      <h3>هل تحتاج حزمة مخصصة؟</h3>
+      <p>للإقامات الطويلة أو الكلاب ذات المتطلبات الخاصة، نصمم حزمة فريدة تناسب احتياجاتك تماماً.</p>
+      <a href="#contact" class="bg">تحدث مع فريقنا</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" aria-labelledby="gh">
+  <p class="s-tag rv">معرض الصور</p>
+  <h2 class="s-h rv" id="gh">لحظات <em>لا تُنسى</em></h2>
+  <p class="s-p rv gallery-desc">نافذة على حياة كلابنا السعيدة في لوفينغ هومز.</p>
+  <div class="gg" id="gal-g">
+    <div class="gi rv" style="grid-column:span 2;grid-row:span 2"><div class="gi-ph" style="height:310px">جاري تحميل الصور...</div></div>
+    <div class="gi rv"><div class="gi-ph" style="height:148px"></div></div>
+    <div class="gi rv"><div class="gi-ph" style="height:148px"></div></div>
+    <div class="gi rv"><div class="gi-ph" style="height:148px"></div></div>
+    <div class="gi rv"><div class="gi-ph" style="height:148px"></div></div>
+  </div>
+</section>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="عرض الصورة">
+  <button id="lb-x" aria-label="إغلاق">✕</button>
+  <img id="lb-img" src="" alt=""/>
+</div>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="abh">
+  <div class="ab-g">
+    <div class="ab-iw rvl">
+      <div id="ab-ph" class="ab-ph">🐶</div>
+      <div class="ab-bd"><div class="ab-bd-n">24/7</div><div class="ab-bd-t">رعاية متواصلة</div></div>
+    </div>
+    <div class="ab-tx rvr">
+      <p class="s-tag" style="text-align:right">من نحن</p>
+      <h2 id="abh">رعاية حقيقية<br/><em>من قلب حقيقي</em></h2>
+      <p>في لوفينغ هومز، نؤمن أن كل كلب يستحق أفضل رعاية ممكنة في بيئة آمنة ومليئة بالمحبة. فريقنا المتخصص يعمل بشغف حقيقي لضمان سعادة وصحة كل كلب يزورنا.</p>
+      <p>نقدم خدماتنا في قلب هونج كونج مع أحدث المرافق وأعلى معايير الرعاية البيطرية، لأن رفيقك الوبري يستحق الأفضل دائماً.</p>
+      <div class="ab-vs">
+        <div class="av"><div class="av-ic">❤</div><div class="av-tx"><h4>رعاية بالحب</h4><p>نعامل كل كلب كجزء من عائلتنا.</p></div></div>
+        <div class="av"><div class="av-ic">🛡</div><div class="av-tx"><h4>أمان تام</h4><p>بيئة مسوّرة وخدمات بيطرية متواصلة.</p></div></div>
+        <div class="av"><div class="av-ic">🎯</div><div class="av-tx"><h4>تخصيص كامل</h4><p>تجربة فريدة تناسب شخصية كلبك.</p></div></div>
+        <div class="av"><div class="av-ic">📱</div><div class="av-tx"><h4>شفافية تامة</h4><p>صور وتحديثات يومية لاطمئنانك.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section id="video" aria-labelledby="vh">
+  <p class="s-tag rv">فيديو</p>
+  <h2 class="s-h rv" id="vh">شاهد <em>الفيديو</em></h2>
+  <p class="s-p rv">فيديو لطيف للكلب</p>
+  <div style="text-align: center;">
+    <video controls style="max-width: 100%; height: auto;">
+      <source src="../Videos/73663-549527825_medium.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<div class="wv" aria-hidden="true">
+  <svg viewBox="0 0 1440 55" preserveAspectRatio="none" height="55">
+    <path d="M0,28 C360,56 1080,0 1440,28 L1440,0 L0,0 Z" fill="#FAF5EC"/>
+  </svg>
+</div>
+
+<!-- CONTACT -->
+<section id="contact" aria-labelledby="coh">
+  <p class="s-tag rv">تواصل معنا</p>
+  <h2 class="s-h rv" id="coh">ابدأ تجربة <em>كلبك</em> اليوم</h2>
+  <p class="s-p rv">فريقنا مستعد للإجابة على جميع استفساراتك واختيار الحزمة المناسبة.</p>
+  <div class="co-g">
+    <div class="co-i rvl">
+      <h3>نسعد بمساعدتك</h3>
+      <p>سواء كنت تريد معرفة المزيد أو حجز إقامة لكلبك أو تصميم حزمة مخصصة، نحن هنا لك دائماً.</p>
+      <div class="cd">
+        <div class="cd-ic"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+        <div class="cd-tx"><span>اتصل بنا</span><strong>+852 XXXX XXXX</strong></div>
+      </div>
+      <div class="cd">
+        <div class="cd-ic"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div class="cd-tx"><span>البريد الإلكتروني</span><strong>info@lovinghomes.hk</strong></div>
+      </div>
+      <div class="cd">
+        <div class="cd-ic"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div class="cd-tx"><span>الموقع</span><strong>هونج كونج</strong></div>
+      </div>
+    </div>
+    <div class="cf rvr">
+      <form id="cform" novalidate aria-label="نموذج التواصل">
+        <div class="fr2">
+          <div class="fg2"><label for="fn">الاسم الكامل *</label><input type="text" id="fn" name="name" required placeholder="أحمد الخطيب" autocomplete="name"/></div>
+          <div class="fg2"><label for="fp">رقم الهاتف *</label><input type="tel" id="fp" name="phone" required placeholder="+852 XXXX XXXX" autocomplete="tel"/></div>
+        </div>
+        <div class="fg2"><label for="fe">البريد الإلكتروني</label><input type="email" id="fe" name="email" placeholder="example@email.com" autocomplete="email"/></div>
+        <div class="fg2">
+          <label for="fk">الحزمة المطلوبة</label>
+          <select id="fk" name="package">
+            <option value="">اختر حزمة...</option>
+            <option value="day">حزمة اليوم</option>
+            <option value="classic">الكلاسيكية</option>
+            <option value="premium">المميزة</option>
+            <option value="custom">حزمة مخصصة</option>
+          </select>
+        </div>
+        <div class="fg2"><label for="fm">رسالتك</label><textarea id="fm" name="message" placeholder="أخبرنا عن كلبك وأي متطلبات خاصة..."></textarea></div>
+        <button type="submit" class="fb">إرسال الرسالة</button>
+        <div class="sbox" id="sbox" role="alert" aria-live="polite">تم الإرسال بنجاح! سنتواصل معك قريباً.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="ft">
+    <div class="fb2">
+      <a href="#hero" class="fl">Loving <span style="color:var(--gold-light);font-style:italic">Homes</span></a>
+      <p>فندق كلاب فاخر في هونج كونج يوفر رعاية استثنائية لرفيقك الوبري.</p>
+    </div>
+    <div class="fc2"><h4>روابط سريعة</h4><a href="#facilities">المرافق</a><a href="#packages">الحزم</a><a href="#gallery">معرض الصور</a><a href="#about">عن الشركة</a></div>
+    <div class="fc2"><h4>الحزم</h4><a href="#packages">حزمة اليوم</a><a href="#packages">الكلاسيكية</a><a href="#packages">المميزة</a><a href="#contact">حزمة مخصصة</a></div>
+    <div class="fc2"><h4>تواصل معنا</h4><a href="tel:+852">+852 XXXX XXXX</a><a href="mailto:info@lovinghomes.hk">info@lovinghomes.hk</a><a href="#contact">احجز الآن</a></div>
+  </div>
+  <div class="fb3">© 2025 Loving Homes Hong Kong · جميع الحقوق محفوظة</div>
+</footer>
+
+<button id="bt" aria-label="العودة للأعلى">
+  <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+
+
+
+
+
+
+
+
+
+<script>
+// === nav.js ===
+/* ═══════════════════════════════════════
+   nav.js – Navigation Logic
+   ═══════════════════════════════════════ */
+
+// ── STICKY NAV ON SCROLL ──
+window.addEventListener('scroll', () => {
+  const nav  = document.getElementById('nav');
+  const btop = document.getElementById('bt');
+  if (nav)  nav.classList.toggle('sc', window.scrollY > 55);
+  if (btop) btop.classList.toggle('on', window.scrollY > 380);
+});
+
+// ── HAMBURGER MENU ──
+const hamBtn   = document.querySelector('.ham');
+const mobileNav = document.getElementById('mob-nav');
+
+if (hamBtn && mobileNav) {
+  hamBtn.addEventListener('click', () => {
+    const isOpen = hamBtn.getAttribute('aria-expanded') === 'true';
+    hamBtn.setAttribute('aria-expanded', !isOpen);
+    mobileNav.classList.toggle('open', !isOpen);
+  });
+
+  mobileNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      hamBtn.setAttribute('aria-expanded', 'false');
+      mobileNav.classList.remove('open');
+    });
+  });
+}
+
+// ── SMOOTH SCROLL ──
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', e => {
+    const target = document.querySelector(anchor.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+// ── BACK TO TOP ──
+const backBtn = document.getElementById('bt');
+if (backBtn) {
+  backBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
+// === cursor.js ===
+/* ═══════════════════════════════════════
+   cursor.js – Custom Cursor Logic
+   ═══════════════════════════════════════ */
+
+(function initCursor() {
+  const dot  = document.getElementById('cur');
+  const ring = document.getElementById('cur-r');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+
+  // Track mouse position
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX;
+    my = e.clientY;
+  });
+
+  // Animate cursor with lag on ring
+  (function animateCursor() {
+    dot.style.left  = mx + 'px';
+    dot.style.top   = my + 'px';
+    rx += (mx - rx) * 0.1;
+    ry += (my - ry) * 0.1;
+    ring.style.left = rx + 'px';
+    ring.style.top  = ry + 'px';
+    requestAnimationFrame(animateCursor);
+  })();
+
+  // Hover effect on interactive elements
+  const interactives = 'a, button, .fc, .pc, .gi, input, select, textarea';
+  document.querySelectorAll(interactives).forEach(el => {
+    el.addEventListener('mouseenter', () => document.body.classList.add('hov'));
+    el.addEventListener('mouseleave', () => document.body.classList.remove('hov'));
+  });
+
+  // Hide/show cursor when leaving/entering viewport
+  document.addEventListener('mouseleave', () => {
+    dot.style.opacity  = '0';
+    ring.style.opacity = '0';
+  });
+  document.addEventListener('mouseenter', () => {
+    dot.style.opacity  = '1';
+    ring.style.opacity = '1';
+  });
+})();
+
+// === particles.js ===
+/* ═══════════════════════════════════════
+   particles.js – Hero Particle System
+   ═══════════════════════════════════════ */
+
+(function initParticles() {
+  const canvas = document.getElementById('pcvs');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let W, H, particles = [];
+
+  function resize() {
+    W = canvas.width  = canvas.offsetWidth;
+    H = canvas.height = canvas.offsetHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  class Particle {
+    constructor() { this.reset(); }
+
+    reset() {
+      this.x     = Math.random() * W;
+      this.y     = Math.random() * H;
+      this.r     = Math.random() * 1.8 + 0.4;
+      this.vx    = (Math.random() - 0.5) * 0.35;
+      this.vy    = -Math.random() * 0.55 - 0.15;
+      this.alpha = Math.random() * 0.45 + 0.1;
+      this.life  = 0;
+      this.maxLife = Math.random() * 220 + 100;
+    }
+
+    update() {
+      this.x += this.vx;
+      this.y += this.vy;
+      this.life++;
+      if (this.life > this.maxLife || this.y < -8) this.reset();
+    }
+
+    draw() {
+      const fade = 1 - this.life / this.maxLife;
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(232, 171, 80, ${this.alpha * fade})`;
+      ctx.fill();
+    }
+  }
+
+  // Create initial particles
+  for (let i = 0; i < 90; i++) {
+    const p = new Particle();
+    p.life = Math.random() * p.maxLife; // stagger start
+    particles.push(p);
+  }
+
+  // Animation loop
+  (function draw() {
+    ctx.clearRect(0, 0, W, H);
+    particles.forEach(p => { p.update(); p.draw(); });
+    requestAnimationFrame(draw);
+  })();
+})();
+
+// === animations.js ===
+/* ═══════════════════════════════════════
+   animations.js – Scroll & UI Animations
+   ═══════════════════════════════════════ */
+
+// ── SCROLL REVEAL ──
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('on'), i * 70);
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.rv, .rvl, .rvr').forEach(el => revealObserver.observe(el));
+
+// ── COUNT-UP ANIMATION ──
+const countObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      document.querySelectorAll('.st-n[data-c]').forEach(el => {
+        const target  = parseInt(el.dataset.c);
+        let current   = 0;
+        const step    = Math.ceil(target / 40);
+        const timer   = setInterval(() => {
+          current = Math.min(current + step, target);
+          el.textContent = current;
+          if (current >= target) clearInterval(timer);
+        }, 55);
+      });
+      countObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+
+const statsEl = document.getElementById('stats');
+if (statsEl) countObserver.observe(statsEl);
+
+// ── 3D TILT ON CARDS ──
+document.querySelectorAll('.pc, .fc').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const rect = card.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width  - 0.5;
+    const y = (e.clientY - rect.top)  / rect.height - 0.5;
+    card.style.transform = `perspective(900px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) translateY(-6px)`;
+  });
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = '';
+  });
+});
+
+// ── PARALLAX SHAPES ON SCROLL ──
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  const sh1 = document.querySelector('.sh1');
+  const sh2 = document.querySelector('.sh2');
+  if (sh1) sh1.style.transform = `rotate(${y * 0.04}deg) translateY(${y * 0.14}px)`;
+  if (sh2) sh2.style.transform = `rotate(${-y * 0.03}deg) translateY(${y * 0.09}px)`;
+});
+
+// === gallery.js ===
+/* ═══════════════════════════════════════
+   gallery.js – Photo Gallery & Lightbox
+   ═══════════════════════════════════════ */
+
+/* ── Lightbox ── */
+function openLightbox(src, alt) {
+  document.getElementById('lb-img').src = src;
+  document.getElementById('lb-img').alt = alt;
+  document.getElementById('lb').classList.add('on');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  document.getElementById('lb').classList.remove('on');
+  document.body.style.overflow = '';
+}
+document.getElementById('lb-x').addEventListener('click', closeLightbox);
+document.getElementById('lb').addEventListener('click', e => { if (e.target === e.currentTarget) closeLightbox(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
+/* ── بناء المعرض ── */
+async function loadGallery() {
+  const grid = document.getElementById('gal-g');
+  grid.innerHTML = '';
+  LOCAL_IMAGES.gallery.forEach((src, i) => {
+    const item = document.createElement('div');
+    item.className = 'gi rv';
+    if (i === 0) { item.style.gridColumn = 'span 2'; item.style.gridRow = 'span 2'; }
+    const h = i === 0 ? '310px' : '148px';
+    const alt = 'صورة من معرض لوفينغ هومز'; // أو استخدم alt مناسب
+    item.innerHTML = `
+      <img src="${src}" alt="${alt}" loading="lazy"
+           style="width:100%;height:${h};object-fit:cover;display:block"/>
+      <div class="gi-ov">
+        <div class="gi-z">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </div>
+      </div>`;
+    item.querySelector('img').addEventListener('click', () => openLightbox(src, alt));
+    grid.appendChild(item);
+  });
+  document.querySelectorAll('#gal-g .rv').forEach(el => revealObserver.observe(el));
+}
+
+// === form.js ===
+/* ═══════════════════════════════════════
+   form.js – Contact Form Handling
+   ═══════════════════════════════════════ */
+
+const contactForm = document.getElementById('cform');
+const successBox  = document.getElementById('sbox');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const name  = document.getElementById('fn').value.trim();
+    const phone = document.getElementById('fp').value.trim();
+
+    // Validation
+    if (!name || !phone) {
+      showError('يرجى ملء الحقول المطلوبة (الاسم ورقم الهاتف).');
+      return;
+    }
+    if (phone.length < 8) {
+      showError('يرجى إدخال رقم هاتف صحيح.');
+      return;
+    }
+
+    // Success
+    if (successBox) {
+      successBox.style.display = 'block';
+      contactForm.reset();
+      setTimeout(() => { successBox.style.display = 'none'; }, 6000);
+    }
+  });
+}
+
+/**
+ * Show inline error message
+ * @param {string} message
+ */
+function showError(message) {
+  alert(message);
+}
+
+// Input focus enhancement
+document.querySelectorAll('input, select, textarea').forEach(field => {
+  field.addEventListener('focus', () => {
+    field.closest('.fg2')?.classList.add('focused');
+  });
+  field.addEventListener('blur', () => {
+    field.closest('.fg2')?.classList.remove('focused');
+  });
+});
+
+// === pixabay.js ===
+/* ═══════════════════════════════════════
+   pixabay.js – Media Loader
+   يستخدم الصور والفيديو المحلية أولاً
+   ويرجع لـ Pixabay كـ fallback
+   ═══════════════════════════════════════ */
+
+const PIXABAY_KEY = '49813523-1c5a73d0a6bdbe1d7b9a6b5e4';
+
+const LOCAL_IMAGES = {
+  facility: [
+    '../Images/facility-grooming.svg',
+    '../Images/facility-room.svg',
+    '../Images/facility-transport.svg',
+    '../Images/facility-park.svg',
+    '../Images/facility-vet.svg',
+    '../Images/facility-indoor-play.svg',
+    '../Images/facility-forest.svg',
+    '../Images/hero-hotel.svg'
+  ],
+  gallery: [
+    '../Images/hero-hotel.svg',
+    '../Images/facility-park.svg',
+    '../Images/facility-grooming.svg',
+    '../Images/facility-forest.svg',
+    '../Images/facility-vet.svg',
+    '../Images/facility-indoor-play.svg'
+  ],
+  about: '../Images/facility-park.svg',
+  heroVideo: '../Videos/dogs-animated.svg'
+};
+
+/* ── جلب صور من Pixabay (fallback) ── */
+async function pxImg(query, count = 3) {
+  try {
+    const url = `https://pixabay.com/api/?key=${PIXABAY_KEY}&q=${encodeURIComponent(query)}&per_page=${count}&safesearch=true&image_type=photo&order=popular&min_width=400&lang=en`;
+    const res  = await fetch(url);
+    const data = await res.json();
+    return data.hits || [];
+  } catch (err) { return []; }
+}
+
+async function pxVid(query) {
+  try {
+    const url  = `https://pixabay.com/api/videos/?key=${PIXABAY_KEY}&q=${encodeURIComponent(query)}&per_page=5&safesearch=true&order=popular&lang=en`;
+    const res  = await fetch(url);
+    const data = await res.json();
+    return data.hits || [];
+  } catch (err) { return []; }
+}
+
+/* ── تحميل الفيديو/الصورة المتحركة للهيرو ── */
+async function loadHeroVideo() {
+  const hv = document.getElementById('hv');
+  // استخدام SVG المتحرك المحلي أولاً
+  hv.style.display = 'none';
+  const bg = document.getElementById('hero');
+  const imgEl = document.getElementById('hero-local-img');
+  if (imgEl) {
+    imgEl.src = LOCAL_IMAGES.heroVideo;
+    imgEl.style.display = 'block';
+    return;
+  }
+  // fallback: Pixabay video
+  const vids = await pxVid('dog playing happy');
+  if (vids.length) {
+    const v = vids[0].videos;
+    const src = v.medium?.url || v.small?.url || v.tiny?.url;
+    if (src) { hv.src = src; hv.style.display = 'block'; hv.load(); }
+  }
+}
+
+/* ── تحميل صور المرافق ── */
+async function loadFacilityImages() {
+  const queries = [
+    'dog grooming salon','dog cozy warm room','dog car transport',
+    'dog park outdoor','dog veterinary care','dog indoor play',
+    'dog forest walk','dog photo portrait'
+  ];
+  for (let i = 0; i < 8; i++) {
+    const ph = document.getElementById(`fph${i}`);
+    if (!ph) continue;
+    // صورة محلية أولاً
+    const img = document.createElement('img');
+    img.className = 'fc-img';
+    img.alt = '';
+    img.loading = 'lazy';
+    img.src = LOCAL_IMAGES.facility[i];
+    // محاولة Pixabay كـ fallback
+    img.onerror = async () => {
+      const hits = await pxImg(queries[i], 1);
+      if (hits.length) img.src = hits[0].webformatURL;
+    };
+    ph.replaceWith(img);
+  }
+}
+
+/* ── تحميل صور بطاقات الحزم ── */
+async function loadPackageImages() {
+  const localPkg = [
+    '../Images/facility-indoor-play.svg',
+    '../Images/facility-park.svg',
+    '../Images/facility-grooming.svg'
+  ];
+  const headers = document.querySelectorAll('.pc-hd');
+  headers.forEach((hd, i) => {
+    if (!localPkg[i]) return;
+    const img = document.createElement('img');
+    img.className = 'pc-hd-img';
+    img.src = localPkg[i];
+    img.alt = '';
+    img.loading = 'lazy';
+    hd.insertBefore(img, hd.firstChild);
+  });
+}
+
+/* ── تحميل صورة "عن الشركة" ── */
+async function loadAboutImage() {
+  const ph = document.getElementById('ab-ph');
+  if (!ph) return;
+  const img = document.createElement('img');
+  img.className = 'ab-img';
+  img.src = LOCAL_IMAGES.about;
+  img.alt = 'كلاب في لوفينغ هومز';
+  img.loading = 'lazy';
+  ph.replaceWith(img);
+}
+
+// === accessibility.js ===
+/* ═══════════════════════════════════════
+   accessibility.js
+   Dark Mode + Font Size Controls
+   ═══════════════════════════════════════ */
+
+(function () {
+
+  const SIZES  = [0.85, 1, 1.15, 1.3];
+  const LABELS = ['صغير', 'عادي', 'كبير', 'كبير جداً'];
+
+  // load saved prefs
+  const saved  = JSON.parse(localStorage.getItem('lh-prefs') || '{}');
+  let dark     = saved.dark ?? false;
+  let fsIdx    = saved.fsIdx ?? 1;  // index into SIZES
+
+  // apply before paint to avoid flash
+  if (dark) document.documentElement.classList.add('dark');
+  document.documentElement.style.fontSize = (SIZES[fsIdx] * 100) + '%';
+
+  document.addEventListener('DOMContentLoaded', () => {
+
+    // ── inject widget HTML ──
+    const widget = document.createElement('div');
+    widget.id = 'a11y-w';
+    widget.innerHTML = `
+      <button id="a11y-btn" aria-label="إعدادات العرض" title="إعدادات العرض">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/>
+          <path d="M12 2v2M12 20v2M2 12h2M20 12h2"/>
+        </svg>
+      </button>
+      <div id="a11y-p" role="dialog" aria-label="إعدادات العرض" hidden>
+        <div class="a11y-sec">
+          <span class="a11y-lbl">حجم الخط</span>
+          <div class="a11y-fs">
+            <button id="fs-m" aria-label="تصغير الخط">A−</button>
+            <span id="fs-v">${LABELS[fsIdx]}</span>
+            <button id="fs-p" aria-label="تكبير الخط">A+</button>
+          </div>
+          <div class="a11y-dots">
+            ${SIZES.map((_,i) => `<button class="fsd${i===fsIdx?' on':''}" data-i="${i}" aria-label="${LABELS[i]}"></button>`).join('')}
+          </div>
+        </div>
+        <div class="a11y-div"></div>
+        <div class="a11y-sec">
+          <span class="a11y-lbl">وضع العرض</span>
+          <button id="a11y-dk" class="${dark?'dk-on':''}">
+            <span class="dk-ic">${dark?'☀️':'🌙'}</span>
+            <span>${dark?'وضع النهار':'الوضع الليلي'}</span>
+          </button>
+        </div>
+        <button id="a11y-rst">↺ إعادة الضبط</button>
+      </div>
+    `;
+    document.body.appendChild(widget);
+
+    // ── inject CSS ──
+    const s = document.createElement('style');
+    s.textContent = CSS;
+    document.head.appendChild(s);
+
+    // ── refs ──
+    const btn   = document.getElementById('a11y-btn');
+    const panel = document.getElementById('a11y-p');
+    const fsM   = document.getElementById('fs-m');
+    const fsP   = document.getElementById('fs-p');
+    const fsV   = document.getElementById('fs-v');
+    const dkBtn = document.getElementById('a11y-dk');
+    const rst   = document.getElementById('a11y-rst');
+
+    // ── toggle panel ──
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      panel.hidden = !panel.hidden;
+    });
+    document.addEventListener('click', e => {
+      if (!widget.contains(e.target)) panel.hidden = true;
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') panel.hidden = true;
+    });
+
+    // ── font size ──
+    fsM.addEventListener('click', () => { if (fsIdx > 0) setFs(fsIdx - 1); });
+    fsP.addEventListener('click', () => { if (fsIdx < SIZES.length-1) setFs(fsIdx + 1); });
+    widget.querySelectorAll('.fsd').forEach(d2 => {
+      d2.addEventListener('click', () => setFs(+d2.dataset.i));
+    });
+
+    function setFs(i) {
+      fsIdx = i;
+      document.documentElement.style.fontSize = (SIZES[i] * 100) + '%';
+      fsV.textContent = LABELS[i];
+      widget.querySelectorAll('.fsd').forEach((d2,j) => d2.classList.toggle('on', j===i));
+      fsM.disabled = i === 0;
+      fsP.disabled = i === SIZES.length - 1;
+      save();
+    }
+
+    // ── dark mode ──
+    dkBtn.addEventListener('click', () => {
+      dark = !dark;
+      document.documentElement.classList.toggle('dark', dark);
+      dkBtn.classList.toggle('dk-on', dark);
+      dkBtn.querySelector('.dk-ic').textContent = dark ? '☀️' : '🌙';
+      dkBtn.querySelector('span:last-child').textContent = dark ? 'وضع النهار' : 'الوضع الليلي';
+      save();
+    });
+
+    // ── reset ──
+    rst.addEventListener('click', () => {
+      dark = false; fsIdx = 1;
+      document.documentElement.classList.remove('dark');
+      document.documentElement.style.fontSize = '100%';
+      dkBtn.classList.remove('dk-on');
+      dkBtn.querySelector('.dk-ic').textContent = '🌙';
+      dkBtn.querySelector('span:last-child').textContent = 'الوضع الليلي';
+      setFs(1);
+      save();
+    });
+
+    function save() {
+      localStorage.setItem('lh-prefs', JSON.stringify({ dark, fsIdx }));
+    }
+
+    // init disabled states
+    fsM.disabled = fsIdx === 0;
+    fsP.disabled = fsIdx === SIZES.length - 1;
+  });
+
+  // ── Widget CSS ──
+  const CSS = `
+    #a11y-w {
+      position: fixed;
+      bottom: 88px;
+      left: 22px;
+      z-index: 9000;
+      font-family: 'Tajawal', sans-serif;
+      direction: rtl;
+    }
+    #a11y-btn {
+      width: 46px; height: 46px;
+      border-radius: 50%;
+      background: var(--gold, #C8882A);
+      border: none; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 18px rgba(200,136,42,.4);
+      transition: transform .2s, background .2s;
+      color: #fff;
+    }
+    #a11y-btn:hover { transform: scale(1.08); background: var(--brown, #6B3A1F); }
+    #a11y-btn svg { width: 20px; height: 20px; }
+
+    #a11y-p {
+      position: absolute;
+      bottom: 56px; left: 0;
+      width: 210px;
+      background: var(--cream, #FAF5EC);
+      border: 1px solid var(--sand, #E8D5B0);
+      border-radius: 14px;
+      padding: 16px 14px 12px;
+      box-shadow: 0 8px 36px rgba(0,0,0,.15);
+      animation: a11y-in .15s ease;
+    }
+    @keyframes a11y-in {
+      from { opacity:0; transform:translateY(8px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+    html.dark #a11y-p {
+      background: #241408;
+      border-color: #3A2010;
+    }
+
+    .a11y-sec { margin-bottom: 12px; }
+    .a11y-lbl {
+      display: block;
+      font-size: .7rem; font-weight: 700;
+      color: var(--muted, #8A6A50);
+      letter-spacing: .07em; text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    html.dark .a11y-lbl { color: #B09070; }
+
+    .a11y-fs {
+      display: flex; align-items: center;
+      gap: 6px; margin-bottom: 8px;
+    }
+    .a11y-fs button {
+      width: 34px; height: 34px; border-radius: 50%;
+      background: var(--sand, #E8D5B0);
+      border: 1px solid transparent;
+      font-weight: 800; font-size: .8rem;
+      cursor: pointer; transition: all .18s;
+      color: var(--brown-dark, #3D1E0A);
+      font-family: monospace;
+      flex-shrink: 0;
+    }
+    .a11y-fs button:hover:not(:disabled) {
+      background: var(--gold, #C8882A); color: #fff;
+    }
+    .a11y-fs button:disabled { opacity: .3; cursor: default; }
+    html.dark .a11y-fs button { background: #3A2010; color: #E8C890; }
+
+    #fs-v {
+      flex: 1; text-align: center;
+      font-size: .85rem; font-weight: 600;
+      color: var(--text, #2A1810);
+    }
+    html.dark #fs-v { color: #E8C890; }
+
+    .a11y-dots {
+      display: flex; gap: 6px; justify-content: center;
+    }
+    .fsd {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--sand, #E8D5B0);
+      border: none; cursor: pointer;
+      padding: 0; transition: all .18s;
+    }
+    .fsd.on { background: var(--gold, #C8882A); transform: scale(1.35); }
+    html.dark .fsd { background: #4A2A10; }
+    html.dark .fsd.on { background: var(--gold, #C8882A); }
+
+    .a11y-div {
+      height: 1px; background: var(--sand, #E8D5B0);
+      margin: 0 0 12px;
+    }
+    html.dark .a11y-div { background: #3A2010; }
+
+    #a11y-dk {
+      width: 100%; padding: 9px 12px;
+      border-radius: 10px;
+      border: 1.5px solid var(--sand, #E8D5B0);
+      background: transparent;
+      cursor: pointer; font-size: .88rem;
+      display: flex; align-items: center; gap: 9px;
+      font-family: 'Tajawal', sans-serif;
+      color: var(--text, #2A1810);
+      transition: all .2s; font-weight: 600;
+    }
+    #a11y-dk:hover { border-color: var(--gold, #C8882A); }
+    #a11y-dk.dk-on {
+      background: #120B04;
+      border-color: var(--gold, #C8882A);
+      color: #E8C890;
+    }
+    html.dark #a11y-dk { color: #E8C890; border-color: #3A2010; }
+    html.dark #a11y-dk.dk-on { background: #0C0804; }
+    .dk-ic { font-size: 1rem; }
+
+    #a11y-rst {
+      width: 100%; margin-top: 8px;
+      padding: 7px; border-radius: 8px;
+      border: 1px solid var(--sand, #E8D5B0);
+      background: transparent; cursor: pointer;
+      font-size: .78rem; color: var(--muted, #8A6A50);
+      font-family: 'Tajawal', sans-serif;
+      transition: all .18s;
+    }
+    #a11y-rst:hover {
+      background: var(--sand, #E8D5B0);
+      color: var(--text, #2A1810);
+    }
+    html.dark #a11y-rst { color: #8A6A50; border-color: #3A2010; }
+    html.dark #a11y-rst:hover { background: #3A2010; color: #E8C890; }
+  `;
+
+})();
+
+// === main.js ===
+/* ═══════════════════════════════════════
+   main.js – App Initialiser
+   ═══════════════════════════════════════ */
+
+// ── مؤقت الشاشة التحميلية ──
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    const loader = document.getElementById('ldr');
+    if (loader) loader.classList.add('hide');
+  }, 2200);
+});
+
+// ── تحميل كل الوسائط من Pixabay ──
+// يعمل مباشرة من المتصفح بدون خادم
+(async function initMedia() {
+  console.log('[Loving Homes] بدء تحميل الوسائط من Pixabay...');
+
+  // فيديو الخلفية أولاً
+  await loadHeroVideo();
+
+  // تحميل باقي الصور بالتوازي
+  await Promise.allSettled([
+    loadFacilityImages(),
+    loadPackageImages(),
+    loadAboutImage(),
+    loadGallery()
+  ]);
+
+  console.log('[Loving Homes] اكتمل تحميل جميع الوسائط');
+})();
+</script>
+</body>
+</html>
